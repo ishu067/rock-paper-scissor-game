@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissors Game</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="user-section" id="user-section">
+            <h2>Player Setup</h2>
+            <div class="user-form">
+                <input type="text" id="player-name" placeholder="Enter your name">
+                <button id="add-player">Add Player</button>
+            </div>
+            <div class="player-list" id="player-list">
+                <!-- Players will be added here -->
+            </div>
+            <button id="start-game" class="start-game-btn">Start Game</button>
+        </div>
+
+        <div class="game-section" id="game-section" style="display: none;">
+            <div class="game-header">
+                <h1>Rock Paper Scissors</h1>
+                <div class="controls">
+                    <button id="refresh-scores" class="icon-button">
+                        <i class="fas fa-sync-alt"></i>
+                    </button>
+                    <button id="switch-player" class="icon-button">
+                        <i class="fas fa-users"></i>
+                    </button>
+                </div>
+            </div>
+            
+            <div class="current-player">
+                <h3>Current Player: <span id="current-player-name">Player</span></h3>
+            </div>
+
+            <div class="scoreboard">
+                <h3>Scoreboard</h3>
+                <div id="scores" class="scores">
+                    <!-- Scores will be added here -->
+                </div>
+            </div>
+            
+            <div class="game-container">
+                <div class="choices">
+                    <button class="choice" data-choice="rock">✊</button>
+                    <button class="choice" data-choice="paper">✋</button>
+                    <button class="choice" data-choice="scissor">✌️</button>
+                </div>
+                
+                <div class="game-info">
+                    <div class="player-choice">
+                        <h2>Your Choice:</h2>
+                        <div id="player-choice-display">?</div>
+                    </div>
+                    <div class="computer-choice">
+                        <h2>Computer's Choice:</h2>
+                        <div id="computer-choice-display">?</div>
+                    </div>
+                </div>
+                
+                <div class="result">
+                    <h2 id="result-text">Choose your move!</h2>
+                </div>
+                
+                <button id="play-again" class="play-again-btn">Play Again</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html> 
